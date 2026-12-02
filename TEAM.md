@@ -1,4 +1,4 @@
-# Team: Room <number>
+# Team: Room <1>
 
 Your team name is your breakout room number. The repo owner types it on the
 first line, exactly as in the guide: replace `<number>` with your room number.
@@ -11,9 +11,9 @@ teammate, starting with `- `. Commit the file once. Nobody else changes it.
 The review reads these names. Nothing else comes off the list. Your team still
 decides in the moment who does what.
 
-Sumit Kumar  : sumiit123
-Milan Bhalla : MilanB905
-Mukul Bansal : meetmukul1993
-Chirag Jain  : cjain4740-ltm
-Nagesh Gopale  : nageshgopale
-Ali Jafar    : jafarrizvi1990
+- Sumit Kumar
+- Milan Bhalla
+- Mukul Bansal
+- Chirag Jain
+- Nagesh Gopale
+- Ali Jafar
