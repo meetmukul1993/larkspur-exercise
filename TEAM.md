@@ -11,6 +11,9 @@ teammate, starting with `- `. Commit the file once. Nobody else changes it.
 The review reads these names. Nothing else comes off the list. Your team still
 decides in the moment who does what.
 
-- <Name>
-- <Name>
-- <Name>
+Sumit Kumar  : sumiit123
+Milan Bhalla : MilanB905
+Mukul Bansal : meetmukul1993
+Chirag Jain  : cjain4740-ltm
+Nagesh Gopale  : nageshgopale
+Ali Jafar    : jafarrizvi1990
