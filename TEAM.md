@@ -16,4 +16,4 @@ decides in the moment who does what.
 - Mukul Bansal
 - Chirag Jain
 - Nagesh Gopale
-- Ali Jafar
+- Sayed Ali Jafar
