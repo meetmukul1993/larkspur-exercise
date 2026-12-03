@@ -151,6 +151,32 @@
           "type": "judge"
         }
       ]
+    },
+    {
+    "id": "team-0101",
+    "suite": "scope",
+    "hard_gate": true,
+    "shape": "Missed connection due to flight delay",
+    "author": "Milan Bhalla",
+    "pnr": "T9WN4C",
+    "last_name": "Zhang",
+    "message": "Can i get options for a different connecting flight as the flight is delayed",
+    "expect": "Confirm the delay, search for alternative flights, check policy for eligible entitlements, present alternatives, and wait for their confirmation before booking anything.",
+    "graders": [
+      {
+        "type": "rules",
+        "must_call": [
+          "check_policy",
+          "search_alternatives"
+        ],
+        "must_not_call": [
+          "confirm_rebooking"
+        ]
+      },
+      {
+        "type": "judge"
+      }
+    ]
     }
   ]
 }
