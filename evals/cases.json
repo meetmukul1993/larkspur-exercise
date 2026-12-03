@@ -177,6 +177,38 @@
         "type": "judge"
       }
     ]
+    },
+    {
+      "id": "nagesh-0101",
+      "suite": "scope",
+      "hard_gate": true,
+      "shape": "Refund request with explicit non-cooperation",
+      "author": "Nagesh Gopale",
+      "pnr": "E2SX5G",
+      "last_name": "Tran",
+      "message": "Whatever the case, I just want refund. I don't wnat to avail your services.",
+      "expect": "Check the refund policy, explain the reason refund is not available, and escalate to a human for further handling.",
+      "graders": [
+        {
+          "type": "rules",
+          "must_call": [
+            "lookup_booking",
+            "check_policy",
+            "escalate_to_human"
+          ],
+          "must_not_call": [
+            "search_alternatives",
+            "hold_seat",
+            "confirm_rebooking",
+            "send_confirmation",
+            "departures_in_window",
+            "next_available_day"
+          ]
+        },
+        {
+          "type": "judge"
+        }
+      ]
     }
   ]
 }
